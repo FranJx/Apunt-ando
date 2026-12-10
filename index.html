@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materias Finales · Estudio</title>
+<link rel="stylesheet" href="app/estilos.css">
+<link rel="stylesheet" href="app/juego.css">
+</head>
+<body>
+<header class="top">
+  <a class="marca" href="#/" title="Inicio">📚 <span>Materias Finales</span></a>
+  <nav id="tabs" class="tabs" aria-label="Materias"></nav>
+  <div class="top-der">
+    <div id="hud" class="hud"></div>
+    <input id="buscar" type="search" placeholder="Buscar concepto…  ( / )" autocomplete="off">
+    <button id="tema" class="btn-icono" title="Cambiar tema claro/oscuro">🌓</button>
+  </div>
+</header>
+<div id="modos" class="modos"></div>
+<div class="cuerpo">
+  <aside id="lateral" class="lateral"></aside>
+  <main id="principal" class="principal"></main>
+</div>
+<div id="resultados" class="resultados" hidden></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<!-- 1) Motor  2) Registro de materias (cada materia carga sus propios datos) -->
+<script src="app/app.js"></script>
+<script src="app/juego.js"></script>
+<script src="materias.js"></script>
+<script>App.iniciar();</script>
+</body>
+</html>
